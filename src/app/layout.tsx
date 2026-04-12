@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     statusBarStyle: "black-translucent",
     title: "GGH O&M",
   },
+  icons: {
+    icon: "/icons/icon-192.png",
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export const viewport: Viewport = {
